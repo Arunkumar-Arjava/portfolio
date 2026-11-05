@@ -1116,31 +1116,41 @@
             </div>
         </div>
 
-        <div class="row mt-5">
+        <div class="container contact-details-wrap">
+            <div class="row g-4 contact-info-grid">
+                <!-- Address -->
+                <div class="col-md-4">
+                    <a class="contact-item" href="https://maps.app.goo.gl/wK3HjrvPD73wLuLZ7" target="_blank" rel="noopener noreferrer" aria-label="Open my address in Google Maps">
+                        <span class="contact-icon"><i class="fa-solid fa-location-dot"></i></span>
+                        <span class="contact-label">Based in</span>
+                        <h4 class="contact-title">Masinagudi, Nilgiris</h4>
+                        <span class="contact-detail">Tamil Nadu &middot; 643223</span>
+                        <span class="contact-action">View on map <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                    </a>
+                </div>
 
-            <!-- Address -->
-            <div class="col-md-4 col-12 text-center contact-item"
-                onclick="window.open('https://maps.app.goo.gl/wK3HjrvPD73wLuLZ7', '_blank')">
-                <h3><i class="fa fa-map-marker contact-icon"></i></h3>
-                <h4 class="contact-title">Address</h4>
-                <p class="contact-detail contact-detail-text">5/274, Group House, Masinagudi, The Nilgiris, Tamilnadu, 643223.</p>
+                <!-- Phone -->
+                <div class="col-md-4">
+                    <a class="contact-item" href="tel:+916380134086" aria-label="Call me at 6380134086">
+                        <span class="contact-icon"><i class="fa-solid fa-phone"></i></span>
+                        <span class="contact-label">Let's talk</span>
+                        <h4 class="contact-title">+91 63801 34086</h4>
+                        <span class="contact-detail">Available for project discussions</span>
+                        <span class="contact-action">Call now <i class="fa-solid fa-arrow-right"></i></span>
+                    </a>
+                </div>
+
+                <!-- Email -->
+                <div class="col-md-4">
+                    <a class="contact-item" href="mailto:arunkumar.msg26@gmail.com" aria-label="Email arunkumar.msg26@gmail.com">
+                        <span class="contact-icon"><i class="fa-solid fa-envelope"></i></span>
+                        <span class="contact-label">Write to me</span>
+                        <h4 class="contact-title">arunkumar.msg26@gmail.com</h4>
+                        <span class="contact-detail">I usually reply within 24 hours</span>
+                        <span class="contact-action">Send an email <i class="fa-solid fa-arrow-right"></i></span>
+                    </a>
+                </div>
             </div>
-
-            <!-- Phone -->
-            <div class="col-md-4 col-12 text-center contact-item" onclick="window.location.href='tel:6380134086'">
-                <h3><i class="fa fa-phone contact-icon"></i></h3>
-                <h4 class="contact-title">Phone</h4>
-                <p class="contact-detail contact-detail-text">6380134086</p>
-            </div>
-
-            <!-- Email -->
-            <div class="col-md-4 col-12 text-center contact-item"
-                onclick="window.location.href='mailto:arunkumar.msg26@gmail.com'">
-                <h3><i class="fa fa-envelope contact-icon"></i></h3>
-                <h4 class="contact-title">Email</h4>
-                <p class="contact-detail contact-detail-text">arunkumar.msg26@gmail.com</p>
-            </div>
-
         </div>
     </div>
     <!-- Ending Contact Section -->
@@ -1378,14 +1388,14 @@
             navToggler.addEventListener('click', function () {
                 const isOpen = navCollapse.classList.toggle('show');
                 navToggler.setAttribute('aria-expanded', isOpen);
-                navIcon.className = isOpen ? 'fas fa-xmark' : 'fas fa-bars';
+                navIcon.className = isOpen ? 'fas fa-xmark nav-icon' : 'fas fa-bars nav-icon';
             });
 
             document.addEventListener('click', function (e) {
                 if (!navCollapse.contains(e.target) && !navToggler.contains(e.target) && navCollapse.classList.contains('show')) {
                     navCollapse.classList.remove('show');
                     navToggler.setAttribute('aria-expanded', 'false');
-                    navIcon.className = 'fas fa-bars';
+                    navIcon.className = 'fas fa-bars nav-icon';
                 }
             });
 
@@ -1393,7 +1403,7 @@
                 link.addEventListener('click', function () {
                     navCollapse.classList.remove('show');
                     navToggler.setAttribute('aria-expanded', 'false');
-                    navIcon.className = 'fas fa-bars';
+                    navIcon.className = 'fas fa-bars nav-icon';
                 });
             });
 
